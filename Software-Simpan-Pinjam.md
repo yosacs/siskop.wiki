@@ -1,4 +1,4 @@
-Koperasi Simpan Pinjam adalah suatu lembaga keuangan selain bank yang dapat memberikan pelayanan kepada masyarakat, berupa pembiayaan dan tabungan.
+Koperasi [Simpan Pinjam](http://siskop.com) adalah suatu lembaga keuangan selain bank yang dapat memberikan pelayanan kepada masyarakat, berupa pembiayaan dan tabungan.
 
 Sumber pendanaan koperasi simpan pinjam di proleh dari simpanan pokok, simpanan wajib dan simpanan sukarela anggota, dana pihak ketiga, lembaga pemerintah, maupun lembaga swasta yang mempunyai kelebihan dana.
 
